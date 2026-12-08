@@ -633,3 +633,13 @@ We track performance across releases. Latest results (v1.2.0, macOS M2 Pro, 32GB
 | Bulk insert (100) | 42ms | 98ms | 165ms | Single transaction |
 
 Benchmark source: `benchmarks/` directory. Run with `./gradlew jmh`.
+
+
+## 📎 Limitation
+Retrieval quality depends on document source.
+Content may contain factual errors, verify important information manually.
+## 🤝 Contribute
+Submit documents, prompts and bugfixes via PR.
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
